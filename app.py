@@ -12,39 +12,27 @@ print(trades.columns)
 
 print("\nData types:")
 print(trades.dtypes)
-import pandas as pd
-
-# Load datasets
-trades = pd.read_csv("data/historical_data.csv")
 sentiment = pd.read_csv("data/fear_greed_index.csv")
-
 # First 5 rows
 print("Trading Data")
 print(trades.head())
-
 print("\nFear & Greed Data")
 print(sentiment.head())
-
 # Shape
 print("\nTrading Dataset Shape:", trades.shape)
 print("Sentiment Dataset Shape:", sentiment.shape)
-
 # Columns
 print("\nTrading Columns:")
 print(trades.columns)
-
 print("\nSentiment Columns:")
 print(sentiment.columns)
-
 # Data Types
 print("\nTrading Data Types:")
 print(trades.dtypes)
-
 print("\nSentiment Data Types:")
 print(sentiment.dtypes)
 print("\nMissing Values in Trading Dataset:")
 print(trades.isnull().sum())
-
 print("\nMissing Values in Sentiment Dataset:")
 print(sentiment.isnull().sum())
 print("\nDuplicate Rows in Trading Dataset:")
